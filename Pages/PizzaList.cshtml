@@ -1,0 +1,16 @@
+@page
+@model PizzaInventory.Pages.PizzaListModel
+
+<h1>Список піц</h1>
+
+<form method="post">
+    <input asp-for="NewPizza" />
+    <button type="submit">Додати піцу</button>
+</form>
+
+<ul>
+    @foreach (var pizza in PizzaInventory.Pages.PizzaListModel.Pizzas)
+    {
+        <li>@pizza</li>
+    }
+</ul>
